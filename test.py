@@ -1,1 +1,1 @@
-print("you are a great player", 2*2)
+print("you are a great player", 2*3)
